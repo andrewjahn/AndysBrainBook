@@ -19,6 +19,7 @@ For this course we will be analyzing an fMRI dataset that used the Flanker task.
 Download the dataset by clicking on the "Download" button at the top of the page. The dataset is about 2 Gigabytes, and comes in a zipped folder. Extract it by double-clicking on the folder, and then move it to your Desktop.
 
 .. figure:: OpenNeuro_DownloadButton.png
+    :alt: The Download Button for the OpenNeuro website
 
 
 After you have downloaded and unzipped the dataset, click on the Next button for an overview of the experimental task used in this study.
